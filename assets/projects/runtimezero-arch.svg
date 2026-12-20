@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="RunTimeZero AlgaCarbon verification architecture diagram">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1520"/>
+      <stop offset="55%" stop-color="#0d222c"/>
+      <stop offset="100%" stop-color="#0a2f2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="960" height="560" fill="url(#bg)"/>
+  <rect width="960" height="560" fill="url(#grid)"/>
+
+  <!-- Header badge -->
+  <g transform="translate(56, 48)">
+    <rect width="214" height="30" rx="15" fill="#14b8a6" fill-opacity="0.14" stroke="#2dd4bf" stroke-opacity="0.45"/>
+    <circle cx="18" cy="15" r="4" fill="#2dd4bf"/>
+    <text x="32" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#5eead4" letter-spacing="0.6">HACKOUT'26 · LIVE SYSTEM</text>
+  </g>
+
+  <text x="56" y="120" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">AlgaCarbon Verification Engine</text>
+  <text x="56" y="152" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" fill="#94a3b8">Making algae-based carbon sequestration claims independently checkable</text>
+
+  <!-- 3 Input source cards -->
+  <g transform="translate(56, 198)">
+    <rect width="248" height="72" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#2dd4bf" letter-spacing="0.8">01 · OPERATOR</text>
+    <text x="20" y="53" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9">Claimed CO₂ Sequestration</text>
+  </g>
+  <g transform="translate(56, 286)">
+    <rect width="248" height="72" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#38bdf8" letter-spacing="0.8">02 · INDEPENDENT</text>
+    <text x="20" y="53" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9">Satellite &amp; Weighbridge</text>
+  </g>
+  <g transform="translate(56, 374)">
+    <rect width="248" height="72" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#334155"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#a78bfa" letter-spacing="0.8">03 · PHYSICS</text>
+    <text x="20" y="53" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#f1f5f9">Sunlight Pond Ceiling</text>
+  </g>
+
+  <!-- Connector paths -->
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-opacity="0.65">
+    <path d="M 304 234 C 350 234, 350 322, 396 322"/>
+    <path d="M 304 322 L 396 322"/>
+    <path d="M 304 410 C 350 410, 350 322, 396 322"/>
+    <path d="M 656 322 L 704 322"/>
+  </g>
+
+  <!-- Core formula engine -->
+  <g transform="translate(396, 224)">
+    <rect width="260" height="196" rx="16" fill="#0b1220" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.7"/>
+    <rect x="16" y="18" width="120" height="24" rx="6" fill="#14b8a6" fill-opacity="0.16"/>
+    <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" fill="#5eead4">ANTI-FRAUD CORE</text>
+    <text x="20" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#f8fafc">creditable = min(</text>
+    <text x="36" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#2dd4bf">claimed,</text>
+    <text x="36" y="126" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#38bdf8">lower_bound,</text>
+    <text x="36" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#c4b5fd">physics_ceiling</text>
+    <text x="20" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#f8fafc">)</text>
+  </g>
+
+  <!-- Output card -->
+  <g transform="translate(704, 232)">
+    <rect width="200" height="180" rx="16" fill="#0f2926" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="22" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#5eead4" letter-spacing="0.8">VERIFIED OUTPUT</text>
+    <text x="22" y="88" font-family="system-ui, sans-serif" font-size="40" font-weight="800" fill="#f8fafc">60 t</text>
+    <text x="22" y="114" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Claim 100t or 150t →</text>
+    <text x="22" y="133" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">always capped at proof</text>
+    <rect x="22" y="148" width="156" height="6" rx="3" fill="#1e293b"/>
+    <rect x="22" y="148" width="94" height="6" rx="3" fill="#2dd4bf"/>
+  </g>
+
+  <!-- Footer meta bar -->
+  <g transform="translate(56, 496)">
+    <text x="0" y="0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">STACK:  Python · Pandas · ML · Anomaly Detection · Node.js · TypeScript · PostgreSQL · Rust WASM</text>
+  </g>
+</svg>

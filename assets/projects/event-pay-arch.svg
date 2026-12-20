@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Event Payment Registration System workflow diagram">
+  <defs>
+    <linearGradient id="epbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="560" fill="url(#epbg)"/>
+  <text x="64" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#38bdf8" letter-spacing="1">BACKEND &amp; PAYMENT WORKFLOW</text>
+  <text x="64" y="148" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="36" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">Event Payment Registration</text>
+  <text x="64" y="180" font-family="system-ui, sans-serif" font-size="16" fill="#94a3b8">End-to-end event signup, REST API routing &amp; Razorpay verification</text>
+
+  <!-- 4 Flow Steps -->
+  <g transform="translate(64, 236)">
+    <rect width="184" height="168" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#334155"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#2dd4bf">STEP 01</text>
+    <text x="20" y="72" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Registration</text>
+    <text x="20" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Attendee submits</text>
+    <text x="20" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">event details via</text>
+    <text x="20" y="140" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">responsive form</text>
+  </g>
+  <g transform="translate(280, 236)">
+    <rect width="184" height="168" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#334155"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#38bdf8">STEP 02</text>
+    <text x="20" y="72" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Express API</text>
+    <text x="20" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Validates payload</text>
+    <text x="20" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">&amp; creates order on</text>
+    <text x="20" y="140" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Node.js backend</text>
+  </g>
+  <g transform="translate(496, 236)">
+    <rect width="184" height="168" rx="14" fill="#0f2926" stroke="#14b8a6" stroke-opacity="0.55"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#5eead4">STEP 03</text>
+    <text x="20" y="72" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Razorpay</text>
+    <text x="20" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Secure online</text>
+    <text x="20" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">checkout modal &amp;</text>
+    <text x="20" y="140" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">transaction ID</text>
+  </g>
+  <g transform="translate(712, 236)">
+    <rect width="184" height="168" rx="14" fill="#1e293b" fill-opacity="0.7" stroke="#334155"/>
+    <text x="20" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#a78bfa">STEP 04</text>
+    <text x="20" y="72" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Verification</text>
+    <text x="20" y="100" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Server verifies</text>
+    <text x="20" y="120" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">payment &amp; confirms</text>
+    <text x="20" y="140" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">seat registration</text>
+  </g>
+
+  <g stroke="#2dd4bf" stroke-width="2" stroke-opacity="0.7">
+    <line x1="248" y1="320" x2="280" y2="320"/>
+    <line x1="464" y1="320" x2="496" y2="320"/>
+    <line x1="680" y1="320" x2="712" y2="320"/>
+  </g>
+
+  <text x="64" y="478" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">STACK:  Node.js · Express.js · REST API Routing · Razorpay Gateway · HTML / CSS / JavaScript</text>
+</svg>
